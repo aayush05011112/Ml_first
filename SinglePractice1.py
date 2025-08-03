@@ -18,8 +18,8 @@ plt.ylabel("Medium value of house per 1000%")
 plt.title("Age VS Price")
 # plt.show()
 
-x=pd.DataFrame(data1[["age"]])
-y=pd.DataFrame(data1[["medv"]])
+x=pd.DataFrame(data.iloc[:,:-1])
+y=pd.DataFrame(data.iloc[:,-1])
 
 x_train,x_test,y_train,y_test=train_test_split(x,y,test_size=0.2,random_state=42)
 

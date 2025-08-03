@@ -49,6 +49,8 @@ model=LinearRegression()
 # print(model)
 
 #Fitting in the model
+# y^ = m1x1+ m2x2+ m3x3...........mo , where m1....n=cofficent & mo= intercept
+
 
 model.fit(x_train,y_train)
 print(model.coef_)
@@ -71,7 +73,8 @@ from sklearn import metrics
 
 print(f"MAE:{metrics.mean_absolute_error(y_test,y_pred)}")
 print(f"MSE:{metrics.mean_squared_error(y_test,y_pred)}")
-print(f"RMSE:{metrics.r2_score(y_test,y_pred)}")
+print(f"RMSE:{np.sqrt(metrics.mean_squared_error(y_test,y_pred))}")
+print(f"Rsquared:{metrics.r2_score(y_test,y_pred)}")
 
 print(f"Test of y:{y_test}")
 

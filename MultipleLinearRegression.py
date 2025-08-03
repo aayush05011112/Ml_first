@@ -26,7 +26,7 @@ model=LinearRegression()
 print(model)
 
 model.fit(x_train,y_train)
-print(model.coef_.flatten())
+print(model.coef_)
 print(model.intercept_)
 
 y_pred=model.predict(x_test)
@@ -37,4 +37,4 @@ from sklearn import metrics
 print(f"Mean absolute Error={metrics.mean_absolute_error(y_test,y_pred)}")
 print(f"Mean square error={metrics.mean_squared_error(y_test,y_pred)}")
 print(f"Mean square error={np.sqrt(metrics.mean_squared_error(y_test,y_pred))}")
-print(f"Squared error{metrics.r2_score(y_test,y_pred)}")
+print(f"Squared error={metrics.r2_score(y_test,y_pred)}")
